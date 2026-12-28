@@ -466,7 +466,7 @@
 				(pin bidirectional line
 					(at -12.7 59.69 0)
 					(length 5.08)
-					(name "DBus0"
+					(name "DBus7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -484,7 +484,7 @@
 				(pin bidirectional line
 					(at -12.7 55.88 0)
 					(length 5.08)
-					(name "DBus1"
+					(name "DBus6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -502,7 +502,7 @@
 				(pin bidirectional line
 					(at -12.7 52.07 0)
 					(length 5.08)
-					(name "DBus2"
+					(name "DBus5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -520,7 +520,7 @@
 				(pin bidirectional line
 					(at -12.7 48.26 0)
 					(length 5.08)
-					(name "DBus3"
+					(name "DBus4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -538,7 +538,7 @@
 				(pin bidirectional line
 					(at -12.7 44.45 0)
 					(length 5.08)
-					(name "DBus4"
+					(name "DBus3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -556,7 +556,7 @@
 				(pin bidirectional line
 					(at -12.7 40.64 0)
 					(length 5.08)
-					(name "DBus5"
+					(name "DBus2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -574,7 +574,7 @@
 				(pin bidirectional line
 					(at -12.7 36.83 0)
 					(length 5.08)
-					(name "DBus6"
+					(name "DBus1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -592,7 +592,7 @@
 				(pin bidirectional line
 					(at -12.7 33.02 0)
 					(length 5.08)
-					(name "DBus7"
+					(name "DBus0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -610,7 +610,7 @@
 				(pin bidirectional line
 					(at -12.7 29.21 0)
 					(length 5.08)
-					(name "LABus0"
+					(name "LABus7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -628,7 +628,7 @@
 				(pin bidirectional line
 					(at -12.7 25.4 0)
 					(length 5.08)
-					(name "LABus1"
+					(name "LABus6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -646,7 +646,7 @@
 				(pin bidirectional line
 					(at -12.7 21.59 0)
 					(length 5.08)
-					(name "LABus2"
+					(name "LABus5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -664,7 +664,7 @@
 				(pin bidirectional line
 					(at -12.7 17.78 0)
 					(length 5.08)
-					(name "LABus3"
+					(name "LABus4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -682,7 +682,7 @@
 				(pin bidirectional line
 					(at -12.7 13.97 0)
 					(length 5.08)
-					(name "LABus4"
+					(name "LABus3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -700,7 +700,7 @@
 				(pin bidirectional line
 					(at -12.7 10.16 0)
 					(length 5.08)
-					(name "LABus5"
+					(name "LABus2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -718,7 +718,7 @@
 				(pin bidirectional line
 					(at -12.7 6.35 0)
 					(length 5.08)
-					(name "LABus6"
+					(name "LABus1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -736,7 +736,7 @@
 				(pin bidirectional line
 					(at -12.7 2.54 0)
 					(length 5.08)
-					(name "LABus7"
+					(name "LABus0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -754,7 +754,7 @@
 				(pin bidirectional line
 					(at -12.7 -1.27 0)
 					(length 5.08)
-					(name "LBBus0"
+					(name "LBBus7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -772,7 +772,7 @@
 				(pin bidirectional line
 					(at -12.7 -5.08 0)
 					(length 5.08)
-					(name "LBBus1"
+					(name "LBBus6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -790,7 +790,7 @@
 				(pin bidirectional line
 					(at -12.7 -8.89 0)
 					(length 5.08)
-					(name "LBBus2"
+					(name "LBBus5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -808,7 +808,7 @@
 				(pin bidirectional line
 					(at -12.7 -12.7 0)
 					(length 5.08)
-					(name "LBBus3"
+					(name "LBBus4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -826,7 +826,7 @@
 				(pin bidirectional line
 					(at -12.7 -16.51 0)
 					(length 5.08)
-					(name "LBBus4"
+					(name "LBBus3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -844,7 +844,7 @@
 				(pin bidirectional line
 					(at -12.7 -20.32 0)
 					(length 5.08)
-					(name "LBBus5"
+					(name "LBBus2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -862,7 +862,7 @@
 				(pin bidirectional line
 					(at -12.7 -24.13 0)
 					(length 5.08)
-					(name "LBBus6"
+					(name "LBBus1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -880,7 +880,7 @@
 				(pin bidirectional line
 					(at -12.7 -27.94 0)
 					(length 5.08)
-					(name "LBBus7"
+					(name "LBBus0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1921,7 +1921,7 @@
 				(pin bidirectional line
 					(at -12.7 59.69 0)
 					(length 5.08)
-					(name "DBus0"
+					(name "DBus7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1939,7 +1939,7 @@
 				(pin bidirectional line
 					(at -12.7 55.88 0)
 					(length 5.08)
-					(name "DBus1"
+					(name "DBus6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1957,7 +1957,7 @@
 				(pin bidirectional line
 					(at -12.7 52.07 0)
 					(length 5.08)
-					(name "DBus2"
+					(name "DBus5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1975,7 +1975,7 @@
 				(pin bidirectional line
 					(at -12.7 48.26 0)
 					(length 5.08)
-					(name "DBus3"
+					(name "DBus4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1993,7 +1993,7 @@
 				(pin bidirectional line
 					(at -12.7 44.45 0)
 					(length 5.08)
-					(name "DBus4"
+					(name "DBus3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2011,7 +2011,7 @@
 				(pin bidirectional line
 					(at -12.7 40.64 0)
 					(length 5.08)
-					(name "DBus5"
+					(name "DBus2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2029,7 +2029,7 @@
 				(pin bidirectional line
 					(at -12.7 36.83 0)
 					(length 5.08)
-					(name "DBus6"
+					(name "DBus1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2047,7 +2047,7 @@
 				(pin bidirectional line
 					(at -12.7 33.02 0)
 					(length 5.08)
-					(name "DBus7"
+					(name "DBus0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2065,7 +2065,7 @@
 				(pin bidirectional line
 					(at -12.7 29.21 0)
 					(length 5.08)
-					(name "LABus0"
+					(name "LABus7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2083,7 +2083,7 @@
 				(pin bidirectional line
 					(at -12.7 25.4 0)
 					(length 5.08)
-					(name "LABus1"
+					(name "LABus6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2101,7 +2101,7 @@
 				(pin bidirectional line
 					(at -12.7 21.59 0)
 					(length 5.08)
-					(name "LABus2"
+					(name "LABus5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2119,7 +2119,7 @@
 				(pin bidirectional line
 					(at -12.7 17.78 0)
 					(length 5.08)
-					(name "LABus3"
+					(name "LABus4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2137,7 +2137,7 @@
 				(pin bidirectional line
 					(at -12.7 13.97 0)
 					(length 5.08)
-					(name "LABus4"
+					(name "LABus3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2155,7 +2155,7 @@
 				(pin bidirectional line
 					(at -12.7 10.16 0)
 					(length 5.08)
-					(name "LABus5"
+					(name "LABus2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2173,7 +2173,7 @@
 				(pin bidirectional line
 					(at -12.7 6.35 0)
 					(length 5.08)
-					(name "LABus6"
+					(name "LABus1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2191,7 +2191,7 @@
 				(pin bidirectional line
 					(at -12.7 2.54 0)
 					(length 5.08)
-					(name "LABus7"
+					(name "LABus0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2209,7 +2209,7 @@
 				(pin bidirectional line
 					(at -12.7 -1.27 0)
 					(length 5.08)
-					(name "LBBus0"
+					(name "LBBus7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2227,7 +2227,7 @@
 				(pin bidirectional line
 					(at -12.7 -5.08 0)
 					(length 5.08)
-					(name "LBBus1"
+					(name "LBBus6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2245,7 +2245,7 @@
 				(pin bidirectional line
 					(at -12.7 -8.89 0)
 					(length 5.08)
-					(name "LBBus2"
+					(name "LBBus5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2263,7 +2263,7 @@
 				(pin bidirectional line
 					(at -12.7 -12.7 0)
 					(length 5.08)
-					(name "LBBus3"
+					(name "LBBus4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2281,7 +2281,7 @@
 				(pin bidirectional line
 					(at -12.7 -16.51 0)
 					(length 5.08)
-					(name "LBBus4"
+					(name "LBBus3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2299,7 +2299,7 @@
 				(pin bidirectional line
 					(at -12.7 -20.32 0)
 					(length 5.08)
-					(name "LBBus5"
+					(name "LBBus2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2317,7 +2317,7 @@
 				(pin bidirectional line
 					(at -12.7 -24.13 0)
 					(length 5.08)
-					(name "LBBus6"
+					(name "LBBus1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2335,7 +2335,7 @@
 				(pin bidirectional line
 					(at -12.7 -27.94 0)
 					(length 5.08)
-					(name "LBBus7"
+					(name "LBBus0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5921,7 +5921,7 @@
 			)
 		)
 	)
-	(global_label "LBA1"
+	(global_label "LBA6"
 		(shape input)
 		(at 72.39 59.69 180)
 		(fields_autoplaced yes)
@@ -6017,7 +6017,7 @@
 			)
 		)
 	)
-	(global_label "BUS4"
+	(global_label "BUS3"
 		(shape input)
 		(at 21.59 40.64 180)
 		(fields_autoplaced yes)
@@ -6065,7 +6065,7 @@
 			)
 		)
 	)
-	(global_label "LBB3"
+	(global_label "LBB4"
 		(shape input)
 		(at 21.59 97.79 180)
 		(fields_autoplaced yes)
@@ -6185,7 +6185,7 @@
 			)
 		)
 	)
-	(global_label "LBA7"
+	(global_label "LBA0"
 		(shape input)
 		(at 72.39 82.55 180)
 		(fields_autoplaced yes)
@@ -6257,7 +6257,7 @@
 			)
 		)
 	)
-	(global_label "BUS2"
+	(global_label "BUS5"
 		(shape input)
 		(at 21.59 33.02 180)
 		(fields_autoplaced yes)
@@ -6305,7 +6305,7 @@
 			)
 		)
 	)
-	(global_label "LBB5"
+	(global_label "LBB2"
 		(shape input)
 		(at 21.59 105.41 180)
 		(fields_autoplaced yes)
@@ -6377,7 +6377,7 @@
 			)
 		)
 	)
-	(global_label "BUS5"
+	(global_label "BUS2"
 		(shape input)
 		(at 21.59 44.45 180)
 		(fields_autoplaced yes)
@@ -6449,7 +6449,7 @@
 			)
 		)
 	)
-	(global_label "BUS0"
+	(global_label "BUS7"
 		(shape input)
 		(at 21.59 25.4 180)
 		(fields_autoplaced yes)
@@ -6497,7 +6497,7 @@
 			)
 		)
 	)
-	(global_label "LBA3"
+	(global_label "LBA4"
 		(shape input)
 		(at 21.59 67.31 180)
 		(fields_autoplaced yes)
@@ -6521,7 +6521,7 @@
 			)
 		)
 	)
-	(global_label "LBB4"
+	(global_label "LBB3"
 		(shape input)
 		(at 72.39 101.6 180)
 		(fields_autoplaced yes)
@@ -6617,7 +6617,7 @@
 			)
 		)
 	)
-	(global_label "LBB1"
+	(global_label "LBB6"
 		(shape input)
 		(at 72.39 90.17 180)
 		(fields_autoplaced yes)
@@ -6665,7 +6665,7 @@
 			)
 		)
 	)
-	(global_label "LBA6"
+	(global_label "LBA1"
 		(shape input)
 		(at 21.59 78.74 180)
 		(fields_autoplaced yes)
@@ -6689,7 +6689,7 @@
 			)
 		)
 	)
-	(global_label "BUS3"
+	(global_label "BUS4"
 		(shape input)
 		(at 21.59 36.83 180)
 		(fields_autoplaced yes)
@@ -6713,7 +6713,7 @@
 			)
 		)
 	)
-	(global_label "LBB5"
+	(global_label "LBB2"
 		(shape input)
 		(at 72.39 105.41 180)
 		(fields_autoplaced yes)
@@ -6761,7 +6761,7 @@
 			)
 		)
 	)
-	(global_label "LBA5"
+	(global_label "LBA2"
 		(shape input)
 		(at 21.59 74.93 180)
 		(fields_autoplaced yes)
@@ -6785,7 +6785,7 @@
 			)
 		)
 	)
-	(global_label "BUS7"
+	(global_label "BUS0"
 		(shape input)
 		(at 72.39 52.07 180)
 		(fields_autoplaced yes)
@@ -6833,7 +6833,7 @@
 			)
 		)
 	)
-	(global_label "LBA5"
+	(global_label "LBA2"
 		(shape input)
 		(at 72.39 74.93 180)
 		(fields_autoplaced yes)
@@ -6857,7 +6857,7 @@
 			)
 		)
 	)
-	(global_label "LBA0"
+	(global_label "LBA7"
 		(shape input)
 		(at 21.59 55.88 180)
 		(fields_autoplaced yes)
@@ -6881,7 +6881,7 @@
 			)
 		)
 	)
-	(global_label "LBB4"
+	(global_label "LBB3"
 		(shape input)
 		(at 21.59 101.6 180)
 		(fields_autoplaced yes)
@@ -6905,7 +6905,7 @@
 			)
 		)
 	)
-	(global_label "LBB7"
+	(global_label "LBB0"
 		(shape input)
 		(at 21.59 113.03 180)
 		(fields_autoplaced yes)
@@ -7121,7 +7121,7 @@
 			)
 		)
 	)
-	(global_label "BUS2"
+	(global_label "BUS5"
 		(shape input)
 		(at 72.39 33.02 180)
 		(fields_autoplaced yes)
@@ -7193,7 +7193,7 @@
 			)
 		)
 	)
-	(global_label "LBA2"
+	(global_label "LBA5"
 		(shape input)
 		(at 21.59 63.5 180)
 		(fields_autoplaced yes)
@@ -7241,7 +7241,7 @@
 			)
 		)
 	)
-	(global_label "LBB2"
+	(global_label "LBB5"
 		(shape input)
 		(at 21.59 93.98 180)
 		(fields_autoplaced yes)
@@ -7385,7 +7385,7 @@
 			)
 		)
 	)
-	(global_label "BUS5"
+	(global_label "BUS2"
 		(shape input)
 		(at 72.39 44.45 180)
 		(fields_autoplaced yes)
@@ -7409,7 +7409,7 @@
 			)
 		)
 	)
-	(global_label "LBB3"
+	(global_label "LBB4"
 		(shape input)
 		(at 72.39 97.79 180)
 		(fields_autoplaced yes)
@@ -7433,7 +7433,7 @@
 			)
 		)
 	)
-	(global_label "BUS4"
+	(global_label "BUS3"
 		(shape input)
 		(at 72.39 40.64 180)
 		(fields_autoplaced yes)
@@ -7913,7 +7913,7 @@
 			)
 		)
 	)
-	(global_label "LBA4"
+	(global_label "LBA3"
 		(shape input)
 		(at 21.59 71.12 180)
 		(fields_autoplaced yes)
@@ -7937,7 +7937,7 @@
 			)
 		)
 	)
-	(global_label "LBB6"
+	(global_label "LBB1"
 		(shape input)
 		(at 21.59 109.22 180)
 		(fields_autoplaced yes)
@@ -8033,7 +8033,7 @@
 			)
 		)
 	)
-	(global_label "LBA6"
+	(global_label "LBA1"
 		(shape input)
 		(at 72.39 78.74 180)
 		(fields_autoplaced yes)
@@ -8057,7 +8057,7 @@
 			)
 		)
 	)
-	(global_label "LBA3"
+	(global_label "LBA4"
 		(shape input)
 		(at 72.39 67.31 180)
 		(fields_autoplaced yes)
@@ -8105,7 +8105,7 @@
 			)
 		)
 	)
-	(global_label "BUS1"
+	(global_label "BUS6"
 		(shape input)
 		(at 21.59 29.21 180)
 		(fields_autoplaced yes)
@@ -8129,7 +8129,7 @@
 			)
 		)
 	)
-	(global_label "LBA7"
+	(global_label "LBA0"
 		(shape input)
 		(at 21.59 82.55 180)
 		(fields_autoplaced yes)
@@ -8273,7 +8273,7 @@
 			)
 		)
 	)
-	(global_label "BUS0"
+	(global_label "BUS7"
 		(shape input)
 		(at 72.39 25.4 180)
 		(fields_autoplaced yes)
@@ -8297,7 +8297,7 @@
 			)
 		)
 	)
-	(global_label "LBB6"
+	(global_label "LBB1"
 		(shape input)
 		(at 72.39 109.22 180)
 		(fields_autoplaced yes)
@@ -8321,7 +8321,7 @@
 			)
 		)
 	)
-	(global_label "LBB0"
+	(global_label "LBB7"
 		(shape input)
 		(at 72.39 86.36 180)
 		(fields_autoplaced yes)
@@ -8393,7 +8393,7 @@
 			)
 		)
 	)
-	(global_label "LBA1"
+	(global_label "LBA6"
 		(shape input)
 		(at 21.59 59.69 180)
 		(fields_autoplaced yes)
@@ -8489,7 +8489,7 @@
 			)
 		)
 	)
-	(global_label "BUS6"
+	(global_label "BUS1"
 		(shape input)
 		(at 72.39 48.26 180)
 		(fields_autoplaced yes)
@@ -8561,7 +8561,7 @@
 			)
 		)
 	)
-	(global_label "BUS1"
+	(global_label "BUS6"
 		(shape input)
 		(at 72.39 29.21 180)
 		(fields_autoplaced yes)
@@ -8633,7 +8633,7 @@
 			)
 		)
 	)
-	(global_label "BUS7"
+	(global_label "BUS0"
 		(shape input)
 		(at 21.59 52.07 180)
 		(fields_autoplaced yes)
@@ -8681,7 +8681,7 @@
 			)
 		)
 	)
-	(global_label "LBB7"
+	(global_label "LBB0"
 		(shape input)
 		(at 72.39 113.03 180)
 		(fields_autoplaced yes)
@@ -8705,7 +8705,7 @@
 			)
 		)
 	)
-	(global_label "BUS6"
+	(global_label "BUS1"
 		(shape input)
 		(at 21.59 48.26 180)
 		(fields_autoplaced yes)
@@ -8825,7 +8825,7 @@
 			)
 		)
 	)
-	(global_label "LBB2"
+	(global_label "LBB5"
 		(shape input)
 		(at 72.39 93.98 180)
 		(fields_autoplaced yes)
@@ -8849,7 +8849,7 @@
 			)
 		)
 	)
-	(global_label "BUS3"
+	(global_label "BUS4"
 		(shape input)
 		(at 72.39 36.83 180)
 		(fields_autoplaced yes)
@@ -8945,7 +8945,7 @@
 			)
 		)
 	)
-	(global_label "LBA0"
+	(global_label "LBA7"
 		(shape input)
 		(at 72.39 55.88 180)
 		(fields_autoplaced yes)
@@ -9017,7 +9017,7 @@
 			)
 		)
 	)
-	(global_label "LBB1"
+	(global_label "LBB6"
 		(shape input)
 		(at 21.59 90.17 180)
 		(fields_autoplaced yes)
@@ -9185,7 +9185,7 @@
 			)
 		)
 	)
-	(global_label "LBA2"
+	(global_label "LBA5"
 		(shape input)
 		(at 72.39 63.5 180)
 		(fields_autoplaced yes)
@@ -9473,7 +9473,7 @@
 			)
 		)
 	)
-	(global_label "LBA4"
+	(global_label "LBA3"
 		(shape input)
 		(at 72.39 71.12 180)
 		(fields_autoplaced yes)
@@ -9497,7 +9497,7 @@
 			)
 		)
 	)
-	(global_label "LBB0"
+	(global_label "LBB7"
 		(shape input)
 		(at 21.59 86.36 180)
 		(fields_autoplaced yes)
